@@ -2,7 +2,7 @@
 
 **Operations Specialist \| CRM & Workflow Automation \| AI Automation**
 
-**I build practical CRM, Automation, and AI systems that help Marketing and Sales teams scale without the chaos.** Starting in full-stack development taught me how to build tools moving into operations taught me how teams actually grow. Campaigns and pipelines only scale when the systems behind them are airtight. Today, I bridge the gap between technical workflows and execution—keeping Marketing, Sales, and clients moving in complete sync.
+**I build practical CRM, Automation, and AI systems that help Marketing and Sales teams scale without the chaos.** Starting in full-stack development taught me how to build tools moving into operations taught me how teams actually grow. Campaigns and pipelines only scale when the systems behind them are airtight. Today, I bridge the gap between technical workflows and execution-keeping Marketing, Sales, and clients moving in complete sync.
 
 ## What I Do
 
