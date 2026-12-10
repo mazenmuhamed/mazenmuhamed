@@ -2,9 +2,7 @@
 
 **Operations Specialist \| CRM & Workflow Automation \| AI Automation**
 
-I build practical systems that help teams work smarter combining CRM
-operations, workflow automation, process optimization, and full-stack
-development.
+**I build practical CRM, Automation, and AI systems that keep teams moving without the chaos.** Starting in full-stack development taught me how to build tools moving into operations taught me how teams actually scale. Creative and revenue work only grow when the systems behind them are airtight. Today, I bridge the gap between technical workflows and execution aligning creative teams, sales, engineering, and clients in complete sync.
 
 Based in Alexandria, Egypt.
 
