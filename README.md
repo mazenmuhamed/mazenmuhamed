@@ -22,14 +22,12 @@
 
 ## Experience Highlights
 
-- Run marketing operations and cross-functional coordination for a
-  Saudi SaaS company supporting 8 B2B and B2C platforms.
-- Built and standardized 25+ Monday.com boards and delivered
-  automation requirements across 3 departments.
-- Helped save approximately 5-10 hours per week through workflow
-  automation and process improvements.
-- Developed internal tools for KPI reporting, task planning, and
-  workflow management.
+- Managed end-to-end marketing operations across 8 B2B and B2C SaaS platforms.
+- Designed and standardized 25+ operational workspaces, creating unified processes and better workflow visibility.
+- Delivered automation solutions across 3 departments, improving cross-functional efficiency.
+- Reduced repetitive manual work by approximately 5–10 hours per week through process automation.
+- Developed internal business tools for performance monitoring, KPI reporting, task management, and operational control.
+- Bridged the gap between business needs, technical teams, and client requirements to ensure effective execution.
 
 ## Current Focus
 
